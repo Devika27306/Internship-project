@@ -1,0 +1,25 @@
+.hero-section {
+  background: linear-gradient(135deg, #e8f5e8 0%, #f0f8f0 50%, #e9ecef 100%);
+  min-height: 80vh;
+}
+
+.feature-card {
+  padding: 2rem;
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.btn-success {
+  background-color: #28a745;
+  border-color: #28a745;
+  transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+  border-color: #1e7e34;
+  transform: translateY(-2px);
+}

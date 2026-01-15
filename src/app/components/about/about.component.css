@@ -1,0 +1,18 @@
+.card {
+  border: none;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+.text-success {
+  color: #28a745 !important;
+}
+
+h1 {
+  color: #28a745;
+  font-weight: bold;
+}
